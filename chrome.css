@@ -37,3 +37,13 @@
         right: 0px;
     }
 }
+
+/* Zen draws the favicon glow of the selected Essential with this same ::after,
+   so undo the indicator's sizing and color there. */
+@media (-moz-pref("zen.theme.essentials-favicon-bg")) {
+    .tabbrowser-tab[zen-essential="true"] .tab-background[selected]::after {
+        width: auto;
+        height: auto;
+        background-color: transparent;
+    }
+}
